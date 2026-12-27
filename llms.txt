@@ -1,0 +1,26 @@
+# DigitalFuture — AI Agent Infrastructure (8 Live x402 & Remote MCP APIs)
+
+> Eight production, stateless edge APIs & Remote MCP servers (Glama 8/8 Grade A, 100% uptime, 44 annotated tools) built for autonomous AI agents.
+
+## Payment Options
+- Card / Apple Pay (Polar.sh, one key `X-API-Key: DF_LIVE_-...` valid across all 8 services): https://buy.polar.sh/polar_cl_FJa66QZyMpP1QpVxGxYcrYiz4Qd4GBmGywNSV1uySi6
+- Dual-Rail x402 v1/v2 USDC:
+  - Base Mainnet (`eip155:8453`): `0x09E9519dC2b8492E5A272945e15d70199B8aF6B4`
+  - Solana Mainnet (`solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp`): `5Krb4iAfhSUapx3Bq6P21WDRLGgCkpGPfHMexaM1kqKy`
+
+## Live APIs & Remote MCP Endpoints
+- AgentGuard + AgentPulse (Hybrid ML MCP security, x402 auditor, sanitizer & 450+ endpoint radar): https://agentguard.pulauberapi.workers.dev (MCP: /mcp)
+- AgentProof (Ed25519 web attestation, A2A JSON notary & signed diff oracle): https://agentproof.pulauberapi.workers.dev (MCP: /mcp)
+- ChainDecode (EVM/Base calldata decoder & pre-flight tx risk auditor): https://chaindecode.pulauberapi.workers.dev (MCP: /mcp)
+- FilingFeed (SEC EDGAR filings, US-GAAP XBRL financials & US Federal Register): https://filingfeed.pulauberapi.workers.dev (MCP: /mcp)
+- PkgShield (npm & PyPI supply-chain CVE, OSV malware & typosquatting auditor): https://pkgshield.pulauberapi.workers.dev (MCP: /mcp)
+- ScrubFix (Deterministic PII/secret redactor, JSON repair & CSV normalizer): https://scrubfix.pulauberapi.workers.dev (MCP: /mcp)
+- FinMath (Deterministic VAT/GST/sales-tax math, IBAN/SWIFT/LEI & business days): https://finmath.pulauberapi.workers.dev (MCP: /mcp)
+- AgentLint (x402 v1/v2, MCP server.json & A2A/OpenAPI 3.1.0 spec validator): https://agentlint.pulauberapi.workers.dev (MCP: /mcp)
+
+## Benchmarks & Reports
+- Hybrid ML Benchmark (v0.7.2, F1 0.9436, ROC-AUC 0.9897): https://agentguard.pulauberapi.workers.dev/benchmark
+- Live x402 Ecosystem Report: https://agentguard.pulauberapi.workers.dev/report
+- Agensi Storefront (6/6 Live Skills + $15 Bundle): https://www.agensi.io/creators/digitalfuture
+- Apify Store (5/5 Pay-Per-Event Actors): https://apify.com/digitalfuture
+- GitHub Organization: https://github.com/digitalfuture

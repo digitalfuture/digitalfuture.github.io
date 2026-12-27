@@ -1,0 +1,13 @@
+{
+  "name": "digitalfuture-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DigitalFuture AI Agent Infrastructure Hub — static GitHub Pages portal and zero-dependency Node.js Cloud Run server.",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

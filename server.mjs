@@ -1,0 +1,63 @@
+import http from "node:http";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const PORT = Number(process.env.PORT || 8080);
+
+const MIME = {
+  ".html": "text/html; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".js": "text/javascript; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
+  ".txt": "text/plain; charset=utf-8",
+  ".png": "image/png",
+  ".ico": "image/x-icon",
+  ".svg": "image/svg+xml",
+};
+
+const ALLOWED_FILES = new Set([
+  "index.html",
+  "styles.css",
+  "app.js",
+  "llms.txt",
+  "robots.txt",
+  "icon.png",
+  "favicon.ico",
+]);
+
+const server = http.createServer((req, res) => {
+  const reqPath = (req.url || "/").split("?")[0];
+  if (reqPath === "/health") {
+    res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
+    res.end(JSON.stringify({ status: "ok", name: "DigitalFuture Hub", services: 8 }));
+    return;
+  }
+
+  const name = reqPath === "/" ? "index.html" : reqPath.replace(/^\/+/, "");
+  if (!ALLOWED_FILES.has(name)) {
+    res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+    res.end("Not found");
+    return;
+  }
+
+  const filePath = path.join(__dirname, name);
+  if (!fs.existsSync(filePath)) {
+    res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+    res.end("Not found");
+    return;
+  }
+
+  const ext = path.extname(name);
+  res.writeHead(200, {
+    "Content-Type": MIME[ext] || "application/octet-stream",
+    "Cache-Control": ext === ".html" ? "public, max-age=300" : "public, max-age=86400",
+    "X-Content-Type-Options": "nosniff",
+  });
+  fs.createReadStream(filePath).pipe(res);
+});
+
+server.listen(PORT, "0.0.0.0", () => {
+  console.log(`DigitalFuture Hub listening on :${PORT}`);
+});
