@@ -25,3 +25,4 @@
 - Agensi Storefront (7/7 Live Skills + $15 & $9 Bundles): https://www.agensi.io/creators/digitalfuture
 - Apify Store (5/5 Pay-Per-Event Actors): https://apify.com/digitalfuture
 - GitHub Organization: https://github.com/digitalfuture
+- 30-Second Quickstart (Claude Code, Cursor, LangGraph, OpenAI Agents): https://github.com/digitalfuture/mcp-x402-quickstart
