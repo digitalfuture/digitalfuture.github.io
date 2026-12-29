@@ -26,3 +26,4 @@
 - Apify Store (5/5 Pay-Per-Event Actors): https://apify.com/digitalfuture
 - GitHub Organization: https://github.com/digitalfuture
 - 30-Second Quickstart (Claude Code, Cursor, LangGraph, OpenAI Agents): https://github.com/digitalfuture/mcp-x402-quickstart
+- DocParse on x402-list (payment-ready, 100% uptime): https://x402-list.com/services/docparse
