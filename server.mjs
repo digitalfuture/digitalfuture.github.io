@@ -31,7 +31,7 @@ const server = http.createServer((req, res) => {
   const reqPath = (req.url || "/").split("?")[0];
   if (reqPath === "/health") {
     res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
-    res.end(JSON.stringify({ status: "ok", name: "DigitalFuture Hub", services: 10 }));
+    res.end(JSON.stringify({ status: "ok", name: "DigitalFuture Hub", services: 11 }));
     return;
   }
 

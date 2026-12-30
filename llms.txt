@@ -1,9 +1,9 @@
-# DigitalFuture — AI Agent Infrastructure (10 Live x402 & Remote MCP APIs)
+# DigitalFuture — AI Agent Infrastructure (11 Live x402 & Remote MCP APIs)
 
-> Ten production, stateless edge & Cloud Run APIs & Remote MCP servers (100% uptime, 58 annotated tools) built for autonomous AI agents.
+> Eleven production, stateless edge & Cloud Run APIs & Remote MCP servers (100% uptime, 65 annotated tools) built for autonomous AI agents.
 
 ## Payment Options
-- Card / Apple Pay (Polar.sh, one key `X-API-Key: DF_LIVE_-...` valid across all 9 services): https://buy.polar.sh/polar_cl_FJa66QZyMpP1QpVxGxYcrYiz4Qd4GBmGywNSV1uySi6
+- Card / Apple Pay (Polar.sh, one key `X-API-Key: DF_LIVE_-...` valid across all 11 services): https://buy.polar.sh/polar_cl_FJa66QZyMpP1QpVxGxYcrYiz4Qd4GBmGywNSV1uySi6
 - Dual-Rail x402 v1/v2 USDC:
   - Base Mainnet (`eip155:8453`): `0x09E9519dC2b8492E5A272945e15d70199B8aF6B4`
   - Solana Mainnet (`solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp`): `5Krb4iAfhSUapx3Bq6P21WDRLGgCkpGPfHMexaM1kqKy`
@@ -19,6 +19,7 @@
 - AgentLint (x402 v1/v2, MCP server.json & A2A/OpenAPI 3.1.0 spec validator): https://agentlint.pulauberapi.workers.dev (MCP: /mcp)
 - DocParse (PDF, DOCX, XLSX & HTML to clean Markdown & JSON/CSV tables, Cloud Run): https://docparse.cloud.run (MCP: /mcp)
 - DocForge (PDF 1.4 reports, exact-math invoices, Excel .xlsx SUM & Word .docx generator, Cloud Run): https://docforge.cloud.run (MCP: /mcp)
+- SanctionsGuard (OFAC SDN, UN, EU & UK sanctions entity & crypto-wallet AML screener, Cloud Run): https://sanctionsguard.cloud.run (MCP: /mcp)
 
 ## Benchmarks & Reports
 - Hybrid ML Benchmark (v0.7.5, F1 0.9436, ROC-AUC 0.9897): https://agentguard.pulauberapi.workers.dev/benchmark
