@@ -22,7 +22,7 @@
 ## Benchmarks & Reports
 - Hybrid ML Benchmark (v0.7.5, F1 0.9436, ROC-AUC 0.9897): https://agentguard.pulauberapi.workers.dev/benchmark
 - Live x402 Ecosystem Report: https://agentguard.pulauberapi.workers.dev/report
-- Agensi Storefront (7/7 Live Skills + $15, $13 & $9 Bundles): https://www.agensi.io/creators/digitalfuture
+- Agensi Storefront (8/8 Live Skills + $24, $15, $13 & $9 Bundles): https://www.agensi.io/creators/digitalfuture
 - Apify Store (5/5 Pay-Per-Event Actors): https://apify.com/digitalfuture
 - GitHub Organization: https://github.com/digitalfuture
 - 30-Second Quickstart (Claude Code, Cursor, LangGraph, OpenAI Agents): https://github.com/digitalfuture/mcp-x402-quickstart
