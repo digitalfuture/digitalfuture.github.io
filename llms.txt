@@ -9,7 +9,7 @@
   - Solana Mainnet (`solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp`): `5Krb4iAfhSUapx3Bq6P21WDRLGgCkpGPfHMexaM1kqKy`
 
 ## Live APIs & Remote MCP Endpoints
-- AgentGuard + AgentPulse (Hybrid ML MCP security, x402 auditor, sanitizer & 548+ endpoint radar): https://agentguard.pulauberapi.workers.dev (MCP: /mcp)
+- AgentGuard + AgentPulse (Hybrid ML MCP security, x402 auditor, sanitizer & 567+ endpoint radar): https://agentguard.pulauberapi.workers.dev (MCP: /mcp)
 - AgentProof (Ed25519 web attestation, A2A JSON notary & signed diff oracle): https://agentproof.pulauberapi.workers.dev (MCP: /mcp)
 - ChainDecode (EVM/Base calldata decoder & pre-flight tx risk auditor): https://chaindecode.pulauberapi.workers.dev (MCP: /mcp)
 - FilingFeed (SEC EDGAR filings, US-GAAP XBRL financials & US Federal Register): https://filingfeed.pulauberapi.workers.dev (MCP: /mcp)
@@ -20,7 +20,7 @@
 - DocParse (PDF, DOCX, XLSX & HTML to clean Markdown & JSON/CSV tables, Cloud Run): https://docparse.cloud.run (MCP: /mcp)
 
 ## Benchmarks & Reports
-- Hybrid ML Benchmark (v0.7.4, F1 0.9436, ROC-AUC 0.9897): https://agentguard.pulauberapi.workers.dev/benchmark
+- Hybrid ML Benchmark (v0.7.5, F1 0.9436, ROC-AUC 0.9897): https://agentguard.pulauberapi.workers.dev/benchmark
 - Live x402 Ecosystem Report: https://agentguard.pulauberapi.workers.dev/report
 - Agensi Storefront (7/7 Live Skills + $15, $13 & $9 Bundles): https://www.agensi.io/creators/digitalfuture
 - Apify Store (5/5 Pay-Per-Event Actors): https://apify.com/digitalfuture
