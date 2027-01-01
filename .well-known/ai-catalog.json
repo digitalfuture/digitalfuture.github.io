@@ -339,7 +339,7 @@
       "identifier": "urn:air:digitalfuture.cloud.run:mcp:signalfeed",
       "displayName": "SignalFeed",
       "type": "application/vnd.mcp+json",
-      "url": "https://signalfeed.cloud.run/mcp",
+      "url": "https://signals.digitalfuture.app/mcp",
       "description": "Ed25519 commit-before-outcome non-custodial crypto trading track record, live trade signals with position sizing and model portfolio weights.",
       "representativeQueries": [
         "verify this trading strategy track record",
@@ -347,9 +347,9 @@
       ],
       "metadata": {
         "transport": "streamable-http",
-        "openapi": "https://signalfeed.cloud.run/openapi.json",
-        "x402": "https://signalfeed.cloud.run/.well-known/x402",
-        "agentCard": "https://signalfeed.cloud.run/.well-known/agent.json",
+        "openapi": "https://signals.digitalfuture.app/openapi.json",
+        "x402": "https://signals.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://signals.digitalfuture.app/.well-known/agent.json",
         "pricingUsd": "$0.025-$0.10",
         "paymentRails": [
           "x402:base-usdc",
