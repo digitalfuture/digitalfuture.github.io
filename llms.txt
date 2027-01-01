@@ -1,6 +1,6 @@
 # DigitalFuture — AI Agent Infrastructure (11 Live x402 & Remote MCP APIs)
 
-> Eleven production, stateless edge & Cloud Run APIs & Remote MCP servers (100% uptime, 65 annotated tools) built for autonomous AI agents.
+> Eleven production, stateless edge & Cloud Run APIs & Remote MCP servers (100% uptime, 66 annotated tools) built for autonomous AI agents.
 
 ## Payment Options
 - Card / Apple Pay (Polar.sh, one key `X-API-Key: DF_LIVE_-...` valid across all 11 services): https://buy.polar.sh/polar_cl_FJa66QZyMpP1QpVxGxYcrYiz4Qd4GBmGywNSV1uySi6
@@ -19,7 +19,7 @@
 - AgentLint (x402 v1/v2, MCP server.json & A2A/OpenAPI 3.1.0 spec validator): https://agentlint.pulauberapi.workers.dev (MCP: /mcp)
 - DocParse (PDF, DOCX, XLSX & HTML to clean Markdown & JSON/CSV tables, Cloud Run): https://docparse.cloud.run (MCP: /mcp)
 - DocForge (PDF 1.4 reports, exact-math invoices, Excel .xlsx SUM & Word .docx generator, Cloud Run): https://docforge.cloud.run (MCP: /mcp)
-- SanctionsGuard (OFAC SDN, UN, EU & UK sanctions entity & crypto-wallet AML screener, Cloud Run): https://sanctionsguard.cloud.run (MCP: /mcp)
+- SanctionsGuard (OFAC SDN, UN, EU & UK sanctions, 2,530 ScamSniffer drainers & Level 1.5 RPC 1-hop crypto-wallet AML screener, Cloud Run): https://sanctionsguard.cloud.run (MCP: /mcp)
 
 ## Discovery
 - ARD 1.0 AI Catalog (all 11 MCP servers): https://digitalfuture.cloud.run/.well-known/ai-catalog.json (mirror: https://digitalfuture.github.io/.well-known/ai-catalog.json)
@@ -27,9 +27,9 @@
 ## Benchmarks & Reports
 - Hybrid ML Benchmark (v0.7.5, F1 0.9436, ROC-AUC 0.9897): https://agentguard.pulauberapi.workers.dev/benchmark
 - Live x402 Ecosystem Report: https://agentguard.pulauberapi.workers.dev/report
-- Agensi Storefront (9/9 Live Skills + $24, $15, $13 & $9 Bundles): https://www.agensi.io/creators/digitalfuture
+- Agensi Storefront (11/11 Live Skills + $24, $15, $13, $12 & $9 Bundles): https://www.agensi.io/creators/digitalfuture
 - Apify Store (5/5 Pay-Per-Event Actors): https://apify.com/digitalfuture
 - GitHub Organization: https://github.com/digitalfuture
 - 30-Second Quickstart (Claude Code, Cursor, LangGraph, OpenAI Agents): https://github.com/digitalfuture/mcp-x402-quickstart
 - DocParse on x402-list (payment-ready, 100% uptime): https://x402-list.com/services/docparse
-- Agents Index (8/8 Verified Partner): https://agentsindex.org/agents/io-github-digitalfuture-agentguard-x402/
+- Agents Index (11/11 Verified Partner): https://agentsindex.org/agents/io-github-digitalfuture-agentguard-x402/
