@@ -36,6 +36,19 @@ const server = http.createServer((req, res) => {
   }
 
   const name = reqPath === "/" ? "index.html" : reqPath.replace(/^\/+/, "");
+  if (name === ".well-known/ai-catalog.json") {
+    const catalogPath = path.join(__dirname, ".well-known", "ai-catalog.json");
+    if (fs.existsSync(catalogPath)) {
+      res.writeHead(200, {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "public, max-age=3600",
+        "Access-Control-Allow-Origin": "*",
+        "X-Content-Type-Options": "nosniff",
+      });
+      fs.createReadStream(catalogPath).pipe(res);
+      return;
+    }
+  }
   if (!ALLOWED_FILES.has(name)) {
     res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
     res.end("Not found");

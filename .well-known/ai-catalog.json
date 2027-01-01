@@ -1,0 +1,289 @@
+{
+  "@context": "https://agenticresourcediscovery.org/context/v1",
+  "specVersion": "1.0",
+  "publisher": {
+    "identifier": "digitalfuture.cloud.run",
+    "displayName": "DigitalFuture",
+    "url": "https://digitalfuture.cloud.run",
+    "repository": "https://github.com/digitalfuture"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:agentguard",
+      "displayName": "AgentGuard + AgentPulse",
+      "type": "application/vnd.mcp+json",
+      "url": "https://agentguard.pulauberapi.workers.dev/mcp",
+      "description": "MCP tool-poisoning scanner, x402 endpoint auditor, prompt-injection sanitizer, stale-state and cross-agent handoff QA, and a live radar of safe x402 endpoints.",
+      "representativeQueries": [
+        "is this MCP server safe to connect to?",
+        "find a safe x402 endpoint for sec edgar",
+        "validate this agent handoff for stale state"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://agentguard.pulauberapi.workers.dev/openapi.json",
+        "x402": "https://agentguard.pulauberapi.workers.dev/.well-known/x402",
+        "agentCard": "https://agentguard.pulauberapi.workers.dev/.well-known/agent.json",
+        "pricingUsd": "$0.001-$0.005",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/agentguard-x402",
+        "repository": "https://github.com/digitalfuture/agentguard-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:agentproof",
+      "displayName": "AgentProof",
+      "type": "application/vnd.mcp+json",
+      "url": "https://agentproof.pulauberapi.workers.dev/mcp",
+      "description": "Ed25519 signed web attestations, A2A JSON notary and signed URL diff oracle.",
+      "representativeQueries": [
+        "sign a tamper-proof attestation of this web page",
+        "notarize this JSON agreement between agents"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://agentproof.pulauberapi.workers.dev/openapi.json",
+        "x402": "https://agentproof.pulauberapi.workers.dev/.well-known/x402",
+        "agentCard": "https://agentproof.pulauberapi.workers.dev/.well-known/agent.json",
+        "pricingUsd": "$0.001-$0.005",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/agentproof-x402",
+        "repository": "https://github.com/digitalfuture/agentproof-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:chaindecode",
+      "displayName": "ChainDecode",
+      "type": "application/vnd.mcp+json",
+      "url": "https://chaindecode.pulauberapi.workers.dev/mcp",
+      "description": "EVM/Base calldata and ABI decoder with pre-flight transaction approval risk audit.",
+      "representativeQueries": [
+        "decode this transaction calldata",
+        "is this token approval risky?"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://chaindecode.pulauberapi.workers.dev/openapi.json",
+        "x402": "https://chaindecode.pulauberapi.workers.dev/.well-known/x402",
+        "agentCard": "https://chaindecode.pulauberapi.workers.dev/.well-known/agent.json",
+        "pricingUsd": "$0.002-$0.003",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/chaindecode-x402",
+        "repository": "https://github.com/digitalfuture/chaindecode-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:filingfeed",
+      "displayName": "FilingFeed",
+      "type": "application/vnd.mcp+json",
+      "url": "https://filingfeed.pulauberapi.workers.dev/mcp",
+      "description": "SEC EDGAR filings, US-GAAP XBRL financials and US Federal Register as clean JSON.",
+      "representativeQueries": [
+        "latest 10-K filings for NVDA",
+        "Apple R&D expense from XBRL"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://filingfeed.pulauberapi.workers.dev/openapi.json",
+        "x402": "https://filingfeed.pulauberapi.workers.dev/.well-known/x402",
+        "agentCard": "https://filingfeed.pulauberapi.workers.dev/.well-known/agent.json",
+        "pricingUsd": "$0.002-$0.003",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/filingfeed-x402",
+        "repository": "https://github.com/digitalfuture/filingfeed-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:pkgshield",
+      "displayName": "PkgShield",
+      "type": "application/vnd.mcp+json",
+      "url": "https://pkgshield.pulauberapi.workers.dev/mcp",
+      "description": "npm and PyPI supply-chain CVE, OSV malware, typosquatting and license auditor.",
+      "representativeQueries": [
+        "is this npm package safe to install?",
+        "check pypi package for malware"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://pkgshield.pulauberapi.workers.dev/openapi.json",
+        "x402": "https://pkgshield.pulauberapi.workers.dev/.well-known/x402",
+        "agentCard": "https://pkgshield.pulauberapi.workers.dev/.well-known/agent.json",
+        "pricingUsd": "$0.001-$0.003",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/pkgshield-x402",
+        "repository": "https://github.com/digitalfuture/pkgshield-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:scrubfix",
+      "displayName": "ScrubFix",
+      "type": "application/vnd.mcp+json",
+      "url": "https://scrubfix.pulauberapi.workers.dev/mcp",
+      "description": "Deterministic PII and secret redactor, broken JSON repair and RFC-4180 CSV normalizer.",
+      "representativeQueries": [
+        "redact PII and API keys from this text",
+        "repair this broken JSON"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://scrubfix.pulauberapi.workers.dev/openapi.json",
+        "x402": "https://scrubfix.pulauberapi.workers.dev/.well-known/x402",
+        "agentCard": "https://scrubfix.pulauberapi.workers.dev/.well-known/agent.json",
+        "pricingUsd": "$0.001-$0.002",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/scrubfix-x402",
+        "repository": "https://github.com/digitalfuture/scrubfix-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:finmath",
+      "displayName": "FinMath",
+      "type": "application/vnd.mcp+json",
+      "url": "https://finmath.pulauberapi.workers.dev/mcp",
+      "description": "Deterministic VAT/GST/sales-tax math, IBAN/SWIFT/LEI validation and global business-day calendars.",
+      "representativeQueries": [
+        "calculate VAT for this invoice",
+        "validate this IBAN"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://finmath.pulauberapi.workers.dev/openapi.json",
+        "x402": "https://finmath.pulauberapi.workers.dev/.well-known/x402",
+        "agentCard": "https://finmath.pulauberapi.workers.dev/.well-known/agent.json",
+        "pricingUsd": "$0.001",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/finmath-x402",
+        "repository": "https://github.com/digitalfuture/finmath-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:agentlint",
+      "displayName": "AgentLint",
+      "type": "application/vnd.mcp+json",
+      "url": "https://agentlint.pulauberapi.workers.dev/mcp",
+      "description": "Validator for x402 v1/v2 responses, MCP server.json and A2A/OpenAPI 3.1 specs.",
+      "representativeQueries": [
+        "lint my x402 402 response",
+        "validate my MCP server.json"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://agentlint.pulauberapi.workers.dev/openapi.json",
+        "x402": "https://agentlint.pulauberapi.workers.dev/.well-known/x402",
+        "agentCard": "https://agentlint.pulauberapi.workers.dev/.well-known/agent.json",
+        "pricingUsd": "$0.001",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/agentlint-x402",
+        "repository": "https://github.com/digitalfuture/agentlint-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:docparse",
+      "displayName": "DocParse",
+      "type": "application/vnd.mcp+json",
+      "url": "https://docparse.cloud.run/mcp",
+      "description": "PDF, DOCX, XLSX and HTML to clean Markdown and JSON/CSV tables.",
+      "representativeQueries": [
+        "convert this PDF to markdown",
+        "extract tables from this xlsx"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://docparse.cloud.run/openapi.json",
+        "x402": "https://docparse.cloud.run/.well-known/x402",
+        "agentCard": "https://docparse.cloud.run/.well-known/agent.json",
+        "pricingUsd": "$0.002-$0.005",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/docparse-x402",
+        "repository": "https://github.com/digitalfuture/docparse-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:docforge",
+      "displayName": "DocForge",
+      "type": "application/vnd.mcp+json",
+      "url": "https://docforge.cloud.run/mcp",
+      "description": "Binary PDF reports, exact-math invoices, Excel .xlsx with SUM formulas and Word .docx generator.",
+      "representativeQueries": [
+        "generate a PDF invoice",
+        "create an xlsx report with totals"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://docforge.cloud.run/openapi.json",
+        "x402": "https://docforge.cloud.run/.well-known/x402",
+        "agentCard": "https://docforge.cloud.run/.well-known/agent.json",
+        "pricingUsd": "$0.003-$0.005",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/docforge-x402",
+        "repository": "https://github.com/digitalfuture/docforge-x402"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:sanctionsguard",
+      "displayName": "SanctionsGuard",
+      "type": "application/vnd.mcp+json",
+      "url": "https://sanctionsguard.cloud.run/mcp",
+      "description": "OFAC, UN, EU and UK sanctions screening, ScamSniffer phishing intel and Level 1.5 pre-flight crypto wallet AML risk.",
+      "representativeQueries": [
+        "is this wallet sanctioned?",
+        "screen this company against OFAC",
+        "pre-flight risk check for this crypto address"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://sanctionsguard.cloud.run/openapi.json",
+        "x402": "https://sanctionsguard.cloud.run/.well-known/x402",
+        "agentCard": "https://sanctionsguard.cloud.run/.well-known/agent.json",
+        "pricingUsd": "$0.01-$0.05",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/sanctionsguard-x402",
+        "repository": "https://github.com/digitalfuture/sanctionsguard-x402"
+      }
+    }
+  ]
+}

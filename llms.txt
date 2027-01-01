@@ -21,6 +21,9 @@
 - DocForge (PDF 1.4 reports, exact-math invoices, Excel .xlsx SUM & Word .docx generator, Cloud Run): https://docforge.cloud.run (MCP: /mcp)
 - SanctionsGuard (OFAC SDN, UN, EU & UK sanctions entity & crypto-wallet AML screener, Cloud Run): https://sanctionsguard.cloud.run (MCP: /mcp)
 
+## Discovery
+- ARD 1.0 AI Catalog (all 11 MCP servers): https://digitalfuture.cloud.run/.well-known/ai-catalog.json (mirror: https://digitalfuture.github.io/.well-known/ai-catalog.json)
+
 ## Benchmarks & Reports
 - Hybrid ML Benchmark (v0.7.5, F1 0.9436, ROC-AUC 0.9897): https://agentguard.pulauberapi.workers.dev/benchmark
 - Live x402 Ecosystem Report: https://agentguard.pulauberapi.workers.dev/report
