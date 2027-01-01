@@ -284,6 +284,81 @@
         "registryName": "io.github.digitalfuture/sanctionsguard-x402",
         "repository": "https://github.com/digitalfuture/sanctionsguard-x402"
       }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:tokenguard",
+      "displayName": "TokenGuard",
+      "type": "application/vnd.mcp+json",
+      "url": "https://tokenguard.cloud.run/mcp",
+      "description": "Pre-trade Solana SPL and EVM ERC-20 token honeypot, mint/freeze authority, holder concentration and DEX liquidity risk oracle with A+..F grades.",
+      "representativeQueries": [
+        "is this Solana or Base token safe to buy?",
+        "check this token for honeypot or rug risks"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://tokenguard.cloud.run/openapi.json",
+        "x402": "https://tokenguard.cloud.run/.well-known/x402",
+        "agentCard": "https://tokenguard.cloud.run/.well-known/agent.json",
+        "pricingUsd": "$0.01-$0.05",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/tokenguard-mcp",
+        "repository": "https://github.com/digitalfuture/tokenguard-mcp"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:marketpulse",
+      "displayName": "MarketPulse",
+      "type": "application/vnd.mcp+json",
+      "url": "https://marketpulse-mcp.cloud.run/mcp",
+      "description": "Live crypto market brief, Hyperliquid funding carry arbitrage, Polymarket active movers and outlier-filtered DeFiLlama yields and stablecoin flows.",
+      "representativeQueries": [
+        "give me today's crypto market brief",
+        "find top Hyperliquid funding arbitrage rates"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://marketpulse-mcp.cloud.run/openapi.json",
+        "x402": "https://marketpulse-mcp.cloud.run/.well-known/x402",
+        "agentCard": "https://marketpulse-mcp.cloud.run/.well-known/agent.json",
+        "pricingUsd": "$0.005-$0.01",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/marketpulse-mcp",
+        "repository": "https://github.com/digitalfuture/marketpulse-mcp"
+      }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.cloud.run:mcp:signalfeed",
+      "displayName": "SignalFeed",
+      "type": "application/vnd.mcp+json",
+      "url": "https://signalfeed.cloud.run/mcp",
+      "description": "Ed25519 commit-before-outcome non-custodial crypto trading track record, live trade signals with position sizing and model portfolio weights.",
+      "representativeQueries": [
+        "verify this trading strategy track record",
+        "get latest crypto model portfolio allocation"
+      ],
+      "metadata": {
+        "transport": "streamable-http",
+        "openapi": "https://signalfeed.cloud.run/openapi.json",
+        "x402": "https://signalfeed.cloud.run/.well-known/x402",
+        "agentCard": "https://signalfeed.cloud.run/.well-known/agent.json",
+        "pricingUsd": "$0.025-$0.10",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/signalfeed-mcp",
+        "repository": "https://github.com/digitalfuture/signalfeed-mcp"
+      }
     }
   ]
 }
