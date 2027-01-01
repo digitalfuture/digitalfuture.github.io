@@ -2,17 +2,17 @@
   "@context": "https://agenticresourcediscovery.org/context/v1",
   "specVersion": "1.0",
   "publisher": {
-    "identifier": "digitalfuture.cloud.run",
+    "identifier": "digitalfuture.app",
     "displayName": "DigitalFuture",
-    "url": "https://digitalfuture.cloud.run",
+    "url": "https://digitalfuture.app",
     "repository": "https://github.com/digitalfuture"
   },
   "entries": [
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:agentguard",
+      "identifier": "urn:air:digitalfuture.app:mcp:agentguard",
       "displayName": "AgentGuard + AgentPulse",
       "type": "application/vnd.mcp+json",
-      "url": "https://agentguard.pulauberapi.workers.dev/mcp",
+      "url": "https://guard.digitalfuture.app/mcp",
       "description": "MCP tool-poisoning scanner, x402 endpoint auditor, prompt-injection sanitizer, stale-state and cross-agent handoff QA, and a live radar of safe x402 endpoints.",
       "representativeQueries": [
         "is this MCP server safe to connect to?",
@@ -21,9 +21,9 @@
       ],
       "metadata": {
         "transport": "streamable-http",
-        "openapi": "https://agentguard.pulauberapi.workers.dev/openapi.json",
-        "x402": "https://agentguard.pulauberapi.workers.dev/.well-known/x402",
-        "agentCard": "https://agentguard.pulauberapi.workers.dev/.well-known/agent.json",
+        "openapi": "https://guard.digitalfuture.app/openapi.json",
+        "x402": "https://guard.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://guard.digitalfuture.app/.well-known/agent.json",
         "pricingUsd": "$0.001-$0.005",
         "paymentRails": [
           "x402:base-usdc",
@@ -35,10 +35,10 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:agentproof",
+      "identifier": "urn:air:digitalfuture.app:mcp:agentproof",
       "displayName": "AgentProof",
       "type": "application/vnd.mcp+json",
-      "url": "https://agentproof.pulauberapi.workers.dev/mcp",
+      "url": "https://proof.digitalfuture.app/mcp",
       "description": "Ed25519 signed web attestations, A2A JSON notary and signed URL diff oracle.",
       "representativeQueries": [
         "sign a tamper-proof attestation of this web page",
@@ -46,9 +46,9 @@
       ],
       "metadata": {
         "transport": "streamable-http",
-        "openapi": "https://agentproof.pulauberapi.workers.dev/openapi.json",
-        "x402": "https://agentproof.pulauberapi.workers.dev/.well-known/x402",
-        "agentCard": "https://agentproof.pulauberapi.workers.dev/.well-known/agent.json",
+        "openapi": "https://proof.digitalfuture.app/openapi.json",
+        "x402": "https://proof.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://proof.digitalfuture.app/.well-known/agent.json",
         "pricingUsd": "$0.001-$0.005",
         "paymentRails": [
           "x402:base-usdc",
@@ -60,10 +60,10 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:chaindecode",
+      "identifier": "urn:air:digitalfuture.app:mcp:chaindecode",
       "displayName": "ChainDecode",
       "type": "application/vnd.mcp+json",
-      "url": "https://chaindecode.pulauberapi.workers.dev/mcp",
+      "url": "https://decode.digitalfuture.app/mcp",
       "description": "EVM/Base calldata and ABI decoder with pre-flight transaction approval risk audit.",
       "representativeQueries": [
         "decode this transaction calldata",
@@ -71,9 +71,9 @@
       ],
       "metadata": {
         "transport": "streamable-http",
-        "openapi": "https://chaindecode.pulauberapi.workers.dev/openapi.json",
-        "x402": "https://chaindecode.pulauberapi.workers.dev/.well-known/x402",
-        "agentCard": "https://chaindecode.pulauberapi.workers.dev/.well-known/agent.json",
+        "openapi": "https://decode.digitalfuture.app/openapi.json",
+        "x402": "https://decode.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://decode.digitalfuture.app/.well-known/agent.json",
         "pricingUsd": "$0.002-$0.003",
         "paymentRails": [
           "x402:base-usdc",
@@ -85,10 +85,10 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:filingfeed",
+      "identifier": "urn:air:digitalfuture.app:mcp:filingfeed",
       "displayName": "FilingFeed",
       "type": "application/vnd.mcp+json",
-      "url": "https://filingfeed.pulauberapi.workers.dev/mcp",
+      "url": "https://filings.digitalfuture.app/mcp",
       "description": "SEC EDGAR filings, US-GAAP XBRL financials and US Federal Register as clean JSON.",
       "representativeQueries": [
         "latest 10-K filings for NVDA",
@@ -96,9 +96,9 @@
       ],
       "metadata": {
         "transport": "streamable-http",
-        "openapi": "https://filingfeed.pulauberapi.workers.dev/openapi.json",
-        "x402": "https://filingfeed.pulauberapi.workers.dev/.well-known/x402",
-        "agentCard": "https://filingfeed.pulauberapi.workers.dev/.well-known/agent.json",
+        "openapi": "https://filings.digitalfuture.app/openapi.json",
+        "x402": "https://filings.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://filings.digitalfuture.app/.well-known/agent.json",
         "pricingUsd": "$0.002-$0.003",
         "paymentRails": [
           "x402:base-usdc",
@@ -110,10 +110,10 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:pkgshield",
+      "identifier": "urn:air:digitalfuture.app:mcp:pkgshield",
       "displayName": "PkgShield",
       "type": "application/vnd.mcp+json",
-      "url": "https://pkgshield.pulauberapi.workers.dev/mcp",
+      "url": "https://pkgshield.digitalfuture.app/mcp",
       "description": "npm and PyPI supply-chain CVE, OSV malware, typosquatting and license auditor.",
       "representativeQueries": [
         "is this npm package safe to install?",
@@ -121,9 +121,9 @@
       ],
       "metadata": {
         "transport": "streamable-http",
-        "openapi": "https://pkgshield.pulauberapi.workers.dev/openapi.json",
-        "x402": "https://pkgshield.pulauberapi.workers.dev/.well-known/x402",
-        "agentCard": "https://pkgshield.pulauberapi.workers.dev/.well-known/agent.json",
+        "openapi": "https://pkgshield.digitalfuture.app/openapi.json",
+        "x402": "https://pkgshield.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://pkgshield.digitalfuture.app/.well-known/agent.json",
         "pricingUsd": "$0.001-$0.003",
         "paymentRails": [
           "x402:base-usdc",
@@ -135,10 +135,10 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:scrubfix",
+      "identifier": "urn:air:digitalfuture.app:mcp:scrubfix",
       "displayName": "ScrubFix",
       "type": "application/vnd.mcp+json",
-      "url": "https://scrubfix.pulauberapi.workers.dev/mcp",
+      "url": "https://scrubfix.digitalfuture.app/mcp",
       "description": "Deterministic PII and secret redactor, broken JSON repair and RFC-4180 CSV normalizer.",
       "representativeQueries": [
         "redact PII and API keys from this text",
@@ -146,9 +146,9 @@
       ],
       "metadata": {
         "transport": "streamable-http",
-        "openapi": "https://scrubfix.pulauberapi.workers.dev/openapi.json",
-        "x402": "https://scrubfix.pulauberapi.workers.dev/.well-known/x402",
-        "agentCard": "https://scrubfix.pulauberapi.workers.dev/.well-known/agent.json",
+        "openapi": "https://scrubfix.digitalfuture.app/openapi.json",
+        "x402": "https://scrubfix.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://scrubfix.digitalfuture.app/.well-known/agent.json",
         "pricingUsd": "$0.001-$0.002",
         "paymentRails": [
           "x402:base-usdc",
@@ -160,10 +160,10 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:finmath",
+      "identifier": "urn:air:digitalfuture.app:mcp:finmath",
       "displayName": "FinMath",
       "type": "application/vnd.mcp+json",
-      "url": "https://finmath.pulauberapi.workers.dev/mcp",
+      "url": "https://finmath.digitalfuture.app/mcp",
       "description": "Deterministic VAT/GST/sales-tax math, IBAN/SWIFT/LEI validation and global business-day calendars.",
       "representativeQueries": [
         "calculate VAT for this invoice",
@@ -171,9 +171,9 @@
       ],
       "metadata": {
         "transport": "streamable-http",
-        "openapi": "https://finmath.pulauberapi.workers.dev/openapi.json",
-        "x402": "https://finmath.pulauberapi.workers.dev/.well-known/x402",
-        "agentCard": "https://finmath.pulauberapi.workers.dev/.well-known/agent.json",
+        "openapi": "https://finmath.digitalfuture.app/openapi.json",
+        "x402": "https://finmath.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://finmath.digitalfuture.app/.well-known/agent.json",
         "pricingUsd": "$0.001",
         "paymentRails": [
           "x402:base-usdc",
@@ -185,10 +185,10 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:agentlint",
+      "identifier": "urn:air:digitalfuture.app:mcp:agentlint",
       "displayName": "AgentLint",
       "type": "application/vnd.mcp+json",
-      "url": "https://agentlint.pulauberapi.workers.dev/mcp",
+      "url": "https://lint.digitalfuture.app/mcp",
       "description": "Validator for x402 v1/v2 responses, MCP server.json and A2A/OpenAPI 3.1 specs.",
       "representativeQueries": [
         "lint my x402 402 response",
@@ -196,9 +196,9 @@
       ],
       "metadata": {
         "transport": "streamable-http",
-        "openapi": "https://agentlint.pulauberapi.workers.dev/openapi.json",
-        "x402": "https://agentlint.pulauberapi.workers.dev/.well-known/x402",
-        "agentCard": "https://agentlint.pulauberapi.workers.dev/.well-known/agent.json",
+        "openapi": "https://lint.digitalfuture.app/openapi.json",
+        "x402": "https://lint.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://lint.digitalfuture.app/.well-known/agent.json",
         "pricingUsd": "$0.001",
         "paymentRails": [
           "x402:base-usdc",
@@ -210,7 +210,7 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:docparse",
+      "identifier": "urn:air:digitalfuture.app:mcp:docparse",
       "displayName": "DocParse",
       "type": "application/vnd.mcp+json",
       "url": "https://docparse.cloud.run/mcp",
@@ -235,7 +235,7 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:docforge",
+      "identifier": "urn:air:digitalfuture.app:mcp:docforge",
       "displayName": "DocForge",
       "type": "application/vnd.mcp+json",
       "url": "https://docforge.cloud.run/mcp",
@@ -260,7 +260,7 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:sanctionsguard",
+      "identifier": "urn:air:digitalfuture.app:mcp:sanctionsguard",
       "displayName": "SanctionsGuard",
       "type": "application/vnd.mcp+json",
       "url": "https://sanctionsguard.cloud.run/mcp",
@@ -286,21 +286,21 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:tokenguard",
+      "identifier": "urn:air:digitalfuture.app:mcp:tokenguard",
       "displayName": "TokenGuard",
       "type": "application/vnd.mcp+json",
       "url": "https://tokenguard.cloud.run/mcp",
-      "description": "Pre-trade Solana SPL and EVM ERC-20 token honeypot, mint/freeze authority, holder concentration and DEX liquidity risk oracle with A+..F grades.",
+      "description": "Pre-trade Solana SPL and EVM token honeypot, mint/freeze authority, liquidity and rug-pull risk oracle (grade A+..F).",
       "representativeQueries": [
-        "is this Solana or Base token safe to buy?",
-        "check this token for honeypot or rug risks"
+        "is this Solana token safe to buy?",
+        "audit this Base token for honeypot risk"
       ],
       "metadata": {
         "transport": "streamable-http",
         "openapi": "https://tokenguard.cloud.run/openapi.json",
         "x402": "https://tokenguard.cloud.run/.well-known/x402",
         "agentCard": "https://tokenguard.cloud.run/.well-known/agent.json",
-        "pricingUsd": "$0.01-$0.05",
+        "pricingUsd": "$0.01-$0.02",
         "paymentRails": [
           "x402:base-usdc",
           "x402:solana-usdc",
@@ -311,14 +311,15 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:marketpulse",
+      "identifier": "urn:air:digitalfuture.app:mcp:marketpulse",
       "displayName": "MarketPulse",
       "type": "application/vnd.mcp+json",
       "url": "https://marketpulse-mcp.cloud.run/mcp",
-      "description": "Live crypto market brief, Hyperliquid funding carry arbitrage, Polymarket active movers and outlier-filtered DeFiLlama yields and stablecoin flows.",
+      "description": "Real-time crypto derivatives and DeFi oracle: Hyperliquid funding carry, Polymarket movers, Fear & Greed, and DeFiLlama yields/stablecoins.",
       "representativeQueries": [
-        "give me today's crypto market brief",
-        "find top Hyperliquid funding arbitrage rates"
+        "current Hyperliquid funding rates",
+        "top Polymarket movers today",
+        "best stablecoin DeFi yields"
       ],
       "metadata": {
         "transport": "streamable-http",
@@ -336,21 +337,22 @@
       }
     },
     {
-      "identifier": "urn:air:digitalfuture.cloud.run:mcp:signalfeed",
+      "identifier": "urn:air:digitalfuture.app:mcp:signalfeed",
       "displayName": "SignalFeed",
       "type": "application/vnd.mcp+json",
       "url": "https://signals.digitalfuture.app/mcp",
-      "description": "Ed25519 commit-before-outcome non-custodial crypto trading track record, live trade signals with position sizing and model portfolio weights.",
+      "description": "Cryptographically blinded Ed25519 crypto trading signals and live portfolio weights (weightPct, leverage, cashPct) backed by 2,858 closed trades (+891.69%, Sharpe 2.55).",
       "representativeQueries": [
-        "verify this trading strategy track record",
-        "get latest crypto model portfolio allocation"
+        "get live blinded crypto trading signals",
+        "check verified signal track record",
+        "get current crypto portfolio allocation"
       ],
       "metadata": {
         "transport": "streamable-http",
         "openapi": "https://signals.digitalfuture.app/openapi.json",
         "x402": "https://signals.digitalfuture.app/.well-known/x402",
         "agentCard": "https://signals.digitalfuture.app/.well-known/agent.json",
-        "pricingUsd": "$0.025-$0.10",
+        "pricingUsd": "$0.05",
         "paymentRails": [
           "x402:base-usdc",
           "x402:solana-usdc",

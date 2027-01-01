@@ -1,5 +1,5 @@
 (() => {
-  const AGENTGUARD_ORIGIN = "https://agentguard.pulauberapi.workers.dev";
+  const AGENTGUARD_ORIGIN = "https://guard.digitalfuture.app";
   const toastEl = document.getElementById("toast");
   let toastTimer = null;
 
@@ -87,7 +87,7 @@
   if (runBtn && inputEl && outEl) {
     runBtn.addEventListener("click", async () => {
       outEl.hidden = false;
-      outEl.textContent = "Scanning via AgentGuard v0.7.5 (Hybrid ML)…";
+      outEl.textContent = "Scanning via AgentGuard v0.7.7 (Hybrid ML)…";
       runBtn.disabled = true;
       try {
         const payload = JSON.parse(inputEl.value);

@@ -1,32 +1,36 @@
-# DigitalFuture — AI Agent Infrastructure (11 Live x402 & Remote MCP APIs)
+# DigitalFuture — AI Agent Infrastructure (14 Live x402 & Remote MCP APIs)
 
-> Eleven production, stateless edge & Cloud Run APIs & Remote MCP servers (100% uptime, 66 annotated tools) built for autonomous AI agents.
+> Fourteen production, stateless edge & Cloud Run APIs & Remote MCP servers (100% uptime, 88+ annotated tools) built for autonomous AI agents.
 
 ## Payment Options
-- Card / Apple Pay (Polar.sh, one key `X-API-Key: DF_LIVE_-...` valid across all 11 services): https://buy.polar.sh/polar_cl_FJa66QZyMpP1QpVxGxYcrYiz4Qd4GBmGywNSV1uySi6
+- Card / Apple Pay (Polar.sh, one key `X-API-Key: DF_LIVE_-...` valid across all 14 services): https://buy.polar.sh/polar_cl_FJa66QZyMpP1QpVxGxYcrYiz4Qd4GBmGywNSV1uySi6
 - Dual-Rail x402 v1/v2 USDC:
   - Base Mainnet (`eip155:8453`): `0x09E9519dC2b8492E5A272945e15d70199B8aF6B4`
   - Solana Mainnet (`solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp`): `5Krb4iAfhSUapx3Bq6P21WDRLGgCkpGPfHMexaM1kqKy`
 
 ## Live APIs & Remote MCP Endpoints
-- AgentGuard + AgentPulse (Hybrid ML MCP security, x402 auditor, sanitizer & 567+ endpoint radar): https://agentguard.pulauberapi.workers.dev (MCP: /mcp)
-- AgentProof (Ed25519 web attestation, A2A JSON notary & signed diff oracle): https://agentproof.pulauberapi.workers.dev (MCP: /mcp)
-- ChainDecode (EVM/Base calldata decoder & pre-flight tx risk auditor): https://chaindecode.pulauberapi.workers.dev (MCP: /mcp)
-- FilingFeed (SEC EDGAR filings, US-GAAP XBRL financials & US Federal Register): https://filingfeed.pulauberapi.workers.dev (MCP: /mcp)
-- PkgShield (npm & PyPI supply-chain CVE, OSV malware & typosquatting auditor): https://pkgshield.pulauberapi.workers.dev (MCP: /mcp)
-- ScrubFix (Deterministic PII/secret redactor, JSON repair & CSV normalizer): https://scrubfix.pulauberapi.workers.dev (MCP: /mcp)
-- FinMath (Deterministic VAT/GST/sales-tax math, IBAN/SWIFT/LEI & business days): https://finmath.pulauberapi.workers.dev (MCP: /mcp)
-- AgentLint (x402 v1/v2, MCP server.json & A2A/OpenAPI 3.1.0 spec validator): https://agentlint.pulauberapi.workers.dev (MCP: /mcp)
+- AgentGuard + AgentPulse (Hybrid ML MCP security, x402 auditor, sanitizer & 629+ endpoint radar): https://guard.digitalfuture.app (MCP: /mcp)
+- AgentProof (Ed25519 web attestation, A2A JSON notary & signed diff oracle): https://proof.digitalfuture.app (MCP: /mcp)
+- ChainDecode (EVM/Base calldata decoder & pre-flight tx risk auditor): https://decode.digitalfuture.app (MCP: /mcp)
+- FilingFeed (SEC EDGAR filings, US-GAAP XBRL financials & US Federal Register): https://filings.digitalfuture.app (MCP: /mcp)
+- PkgShield (npm & PyPI supply-chain CVE, OSV malware & typosquatting auditor): https://pkgshield.digitalfuture.app (MCP: /mcp)
+- ScrubFix (Deterministic PII/secret redactor, JSON repair & CSV normalizer): https://scrubfix.digitalfuture.app (MCP: /mcp)
+- FinMath (Deterministic VAT/GST/sales-tax math, IBAN/SWIFT/LEI & business days): https://finmath.digitalfuture.app (MCP: /mcp)
+- AgentLint (x402 v1/v2, MCP server.json & A2A/OpenAPI 3.1.0 spec validator): https://lint.digitalfuture.app (MCP: /mcp)
+- SignalFeed (Cryptographically blinded Ed25519 crypto trading signals & portfolio weights, 2,858 closed trades, +891.69%, Sharpe 2.55): https://signals.digitalfuture.app (MCP: /mcp)
 - DocParse (PDF, DOCX, XLSX & HTML to clean Markdown & JSON/CSV tables, Cloud Run): https://docparse.cloud.run (MCP: /mcp)
 - DocForge (PDF 1.4 reports, exact-math invoices, Excel .xlsx SUM & Word .docx generator, Cloud Run): https://docforge.cloud.run (MCP: /mcp)
 - SanctionsGuard (OFAC SDN, UN, EU & UK sanctions, 2,530 ScamSniffer drainers & Level 1.5 RPC 1-hop crypto-wallet AML screener, Cloud Run): https://sanctionsguard.cloud.run (MCP: /mcp)
+- TokenGuard (Pre-trade Solana SPL & EVM token honeypot, authority & rug-pull risk oracle, grade A+..F, Cloud Run): https://tokenguard.cloud.run (MCP: /mcp)
+- MarketPulse (Hyperliquid funding carry, Polymarket movers, Fear & Greed & DeFiLlama yields/stablecoins, Cloud Run): https://marketpulse-mcp.cloud.run (MCP: /mcp)
 
 ## Discovery
-- ARD 1.0 AI Catalog (all 11 MCP servers): https://digitalfuture.cloud.run/.well-known/ai-catalog.json (mirror: https://digitalfuture.github.io/.well-known/ai-catalog.json)
+- ARD 1.0 AI Catalog (all 14 MCP servers): https://digitalfuture.app/.well-known/ai-catalog.json (mirror: https://digitalfuture.github.io/.well-known/ai-catalog.json)
 
 ## Benchmarks & Reports
-- Hybrid ML Benchmark (v0.7.5, F1 0.9436, ROC-AUC 0.9897): https://agentguard.pulauberapi.workers.dev/benchmark
-- Live x402 Ecosystem Report: https://agentguard.pulauberapi.workers.dev/report
+- SignalFeed Verified Track Record (2,858 closed trades, +891.69%, Sharpe 2.55, PF 1.77, Max DD -12.49%): https://signals.digitalfuture.app
+- Hybrid ML Benchmark (v0.7.7, F1 0.9436, ROC-AUC 0.9897): https://guard.digitalfuture.app/benchmark
+- Live x402 Ecosystem Report: https://guard.digitalfuture.app/report
 - Agensi Storefront (11/11 Live Skills + $24, $15, $13, $12 & $9 Bundles): https://www.agensi.io/creators/digitalfuture
 - Apify Store (5/5 Pay-Per-Event Actors): https://apify.com/digitalfuture
 - GitHub Organization: https://github.com/digitalfuture
