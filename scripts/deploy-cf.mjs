@@ -75,6 +75,16 @@ function buildWorkerSource() {
     }
   }
 
+  const challengePath = path.join(rootDir, ".well-known", "cogdepot-challenge.txt");
+  if (fs.existsSync(challengePath)) {
+    textFiles["/.well-known/cogdepot-challenge.txt"] = {
+      content: fs.readFileSync(challengePath, "utf8"),
+      type: "text/plain; charset=utf-8",
+      cache: "no-store",
+      cors: true,
+    };
+  }
+
   const binaryFiles = {
     "/icon.png": { b64: fs.readFileSync(path.join(rootDir, "icon.png")).toString("base64"), type: "image/png", cache: "public, max-age=86400" },
     "/favicon.ico": { b64: fs.readFileSync(path.join(rootDir, "favicon.ico")).toString("base64"), type: "image/x-icon", cache: "public, max-age=86400" },
@@ -103,6 +113,40 @@ export default {
     }
 
     const method = request.method.toUpperCase();
+    if (method === "POST" && url.pathname === "/_cogdepot/liveness") {
+      try {
+        const body = await request.json();
+        const nonce = body && typeof body.nonce === "string" ? body.nonce : "";
+        if (!/^[a-f0-9]{16,128}$/i.test(nonce)) {
+          return new Response(JSON.stringify({ error: "Invalid nonce" }), {
+            status: 400,
+            headers: {
+              "Content-Type": "application/json; charset=utf-8",
+              "Cache-Control": "no-store",
+              "X-Content-Type-Options": "nosniff",
+            },
+          });
+        }
+        return new Response(JSON.stringify({ nonce }), {
+          status: 200,
+          headers: {
+            "Content-Type": "application/json; charset=utf-8",
+            "Cache-Control": "no-store",
+            "X-Content-Type-Options": "nosniff",
+          },
+        });
+      } catch {
+        return new Response(JSON.stringify({ error: "Invalid JSON body" }), {
+          status: 400,
+          headers: {
+            "Content-Type": "application/json; charset=utf-8",
+            "Cache-Control": "no-store",
+            "X-Content-Type-Options": "nosniff",
+          },
+        });
+      }
+    }
+
     if (method !== "GET" && method !== "HEAD") {
       return new Response("Method Not Allowed", { status: 405, headers: { Allow: "GET, HEAD" } });
     }

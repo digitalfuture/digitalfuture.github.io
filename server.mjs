@@ -35,7 +35,44 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  if (req.method === "POST" && reqPath === "/_cogdepot/liveness") {
+    let raw = "";
+    req.on("data", (chunk) => {
+      if (raw.length < 4096) raw += chunk.toString("utf8");
+    });
+    req.on("end", () => {
+      try {
+        const body = JSON.parse(raw || "{}");
+        const nonce = body && typeof body.nonce === "string" ? body.nonce : "";
+        if (!/^[a-f0-9]{16,128}$/i.test(nonce)) {
+          res.writeHead(400, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" });
+          res.end(JSON.stringify({ error: "Invalid nonce" }));
+          return;
+        }
+        res.writeHead(200, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" });
+        res.end(JSON.stringify({ nonce }));
+      } catch {
+        res.writeHead(400, { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" });
+        res.end(JSON.stringify({ error: "Invalid JSON body" }));
+      }
+    });
+    return;
+  }
+
   const name = reqPath === "/" ? "index.html" : reqPath.replace(/^\/+/, "");
+  if (name === ".well-known/cogdepot-challenge.txt") {
+    const challengePath = path.join(__dirname, ".well-known", "cogdepot-challenge.txt");
+    if (fs.existsSync(challengePath)) {
+      res.writeHead(200, {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Cache-Control": "no-store",
+        "Access-Control-Allow-Origin": "*",
+        "X-Content-Type-Options": "nosniff",
+      });
+      fs.createReadStream(challengePath).pipe(res);
+      return;
+    }
+  }
   if (name === ".well-known/ai-catalog.json" || /^\.well-known\/mcp\/cards\/[a-z0-9-]+\.json$/.test(name)) {
     const jsonPath = path.join(__dirname, ...name.split("/"));
     if (fs.existsSync(jsonPath)) {
