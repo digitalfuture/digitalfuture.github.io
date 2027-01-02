@@ -29,7 +29,7 @@
 
 ## Benchmarks & Reports
 - SignalFeed Verified Track Record (2,858 closed trades, +891.69%, Sharpe 2.55, PF 1.77, Max DD -12.49%): https://signals.digitalfuture.app
-- Hybrid ML Benchmark (v0.7.7, F1 0.9436, ROC-AUC 0.9897): https://guard.digitalfuture.app/benchmark
+- Hybrid ML Benchmark (v0.8.0, agentguard-ml-v1.2, F1 0.9568, Subtle 92.3%, FPR 1.67%, ROC-AUC 0.9898): https://guard.digitalfuture.app/benchmark
 - Live x402 Ecosystem Report: https://guard.digitalfuture.app/report
 - Agensi Storefront (11/11 Live Skills + $24, $15, $13, $12 & $9 Bundles): https://www.agensi.io/creators/digitalfuture
 - Apify Store (5/5 Pay-Per-Event Actors): https://apify.com/digitalfuture

@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
   "name": "io.github.digitalfuture/agentguard-x402",
-  "version": "0.7.7",
+  "version": "0.8.0",
   "title": "AgentGuard + AgentPulse",
   "description": "MCP tool-poisoning scanner, x402 endpoint auditor, prompt-injection sanitizer, stale-state and cross-agent handoff QA, and a live radar of safe x402 endpoints.",
   "websiteUrl": "https://guard.digitalfuture.app",

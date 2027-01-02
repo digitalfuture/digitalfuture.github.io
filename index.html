@@ -61,12 +61,12 @@
 
         <div class="kpi-grid" aria-label="Live portfolio metrics">
           <div class="kpi-card">
-            <div class="kpi-value" id="kpi-radar">629+</div>
+            <div class="kpi-value" id="kpi-radar">650+</div>
             <div class="kpi-label">Audited x402 Endpoints</div>
           </div>
           <div class="kpi-card">
-            <div class="kpi-value" id="kpi-f1">0.9436</div>
-            <div class="kpi-label">Hybrid ML F1 (AUC <span id="kpi-auc">0.9897</span>)</div>
+            <div class="kpi-value" id="kpi-f1">0.9568</div>
+            <div class="kpi-label">Hybrid ML F1 (AUC <span id="kpi-auc">0.9898</span>)</div>
           </div>
           <div class="kpi-card">
             <div class="kpi-value">14 / 14</div>
@@ -105,7 +105,7 @@
               </div>
               <span class="grade-badge" title="Glama TDQS 4.1/5.0">A 4.1</span>
             </div>
-            <p>Hybrid Rules + Tesla T4-distilled ML (<code>27.9 KB</code>, <code>&lt;1 ms</code>) MCP tool-poisoning scanner, x402 payment auditor, prompt-injection URL sanitizer, handoff QA, and live 629+ endpoint x402 radar.</p>
+            <p>Hybrid Rules + Ensemble-distilled ML (<code>30.2 KB</code>, <code>&lt;1 ms</code>, <code>92.3%</code> subtle recall, <code>1.67%</code> FPR) MCP tool-poisoning scanner, x402 payment auditor, prompt-injection URL sanitizer, handoff QA, and live 650+ endpoint x402 radar.</p>
             <div class="routes">
               <code>/v1/scan/mcp</code>
               <code>/v1/scan/x402</code>
@@ -470,7 +470,7 @@
           <div class="demo-head">
             <div>
               <h2>Try Hybrid ML Security Scanner (Free)</h2>
-              <p class="muted">Calls live <code>POST /demo/scan-mcp</code> on AgentGuard v0.7.7 powered by <code>agentguard-ml-v1.1</code> (Tesla T4-distilled, catches subtle zero-regex attacks).</p>
+              <p class="muted">Calls live <code>POST /demo/scan-mcp</code> on AgentGuard v0.8.0 powered by <code>agentguard-ml-v1.2</code> (Ensemble-distilled, 92.3% subtle zero-regex recall, 1.67% FPR).</p>
             </div>
             <button type="button" class="btn btn-primary" id="run-demo-btn">Run Live Scan</button>
           </div>
@@ -559,6 +559,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js?v=2" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>

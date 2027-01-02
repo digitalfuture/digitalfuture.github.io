@@ -88,7 +88,7 @@
   if (runBtn && inputEl && outEl) {
     runBtn.addEventListener("click", async () => {
       outEl.hidden = false;
-      outEl.textContent = "Scanning via AgentGuard v0.7.7 (Hybrid ML)…";
+      outEl.textContent = "Scanning via AgentGuard v0.8.0 (Hybrid ML v1.2)…";
       runBtn.disabled = true;
       try {
         const payload = JSON.parse(inputEl.value);
