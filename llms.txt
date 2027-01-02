@@ -1,9 +1,9 @@
-# DigitalFuture — AI Agent Infrastructure (14 Live x402 & Remote MCP APIs)
+# DigitalFuture — AI Agent Infrastructure (15 Live x402 & Remote MCP APIs)
 
-> Fourteen production, stateless edge & Cloud Run APIs & Remote MCP servers (100% uptime, 88+ annotated tools) built for autonomous AI agents.
+> Fifteen production, stateless edge & Cloud Run APIs & Remote MCP servers (100% uptime, 95+ annotated tools) built for autonomous AI agents.
 
 ## Payment Options
-- Card / Apple Pay (Polar.sh, one key `X-API-Key: DF_LIVE_-...` valid across all 14 services): https://buy.polar.sh/polar_cl_FJa66QZyMpP1QpVxGxYcrYiz4Qd4GBmGywNSV1uySi6
+- Card / Apple Pay (Polar.sh, one key `X-API-Key: DF_LIVE_-...` valid across all 15 services): https://buy.polar.sh/polar_cl_FJa66QZyMpP1QpVxGxYcrYiz4Qd4GBmGywNSV1uySi6
 - Dual-Rail x402 v1/v2 USDC:
   - Base Mainnet (`eip155:8453`): `0x09E9519dC2b8492E5A272945e15d70199B8aF6B4`
   - Solana Mainnet (`solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp`): `5Krb4iAfhSUapx3Bq6P21WDRLGgCkpGPfHMexaM1kqKy`
@@ -23,9 +23,10 @@
 - SanctionsGuard (OFAC SDN, UN, EU & UK sanctions, 2,530 ScamSniffer drainers & Level 1.5 RPC 1-hop crypto-wallet AML screener, Cloud Run): https://sanctionsguard.cloud.run (MCP: /mcp)
 - TokenGuard (Pre-trade Solana SPL & EVM token honeypot, authority & rug-pull risk oracle, grade A+..F, Cloud Run): https://tokenguard.cloud.run (MCP: /mcp)
 - MarketPulse (Hyperliquid funding carry, Polymarket movers, Fear & Greed & DeFiLlama yields/stablecoins, Cloud Run): https://marketpulse-mcp.cloud.run (MCP: /mcp)
+- WebBrief (SSRF-safe URL-to-Markdown, OpenGraph/JSON-LD metadata, RSS/Atom/JSON-Feed & XML sitemap extractor with prompt-injection hygiene, CF Workers): https://webbrief.digitalfuture.app (MCP: /mcp)
 
 ## Discovery
-- ARD 1.0 AI Catalog (all 14 MCP servers): https://digitalfuture.app/.well-known/ai-catalog.json (mirror: https://digitalfuture.github.io/.well-known/ai-catalog.json)
+- ARD 1.0 AI Catalog (all 15 MCP servers): https://digitalfuture.app/.well-known/ai-catalog.json (mirror: https://digitalfuture.github.io/.well-known/ai-catalog.json)
 
 ## Benchmarks & Reports
 - SignalFeed Verified Track Record (2,858 closed trades, +891.69%, Sharpe 2.55, PF 1.77, Max DD -12.49%): https://signals.digitalfuture.app

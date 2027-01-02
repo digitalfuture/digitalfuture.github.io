@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/webbrief-mcp",
+  "version": "0.1.0",
+  "title": "WebBrief",
+  "description": "SSRF-safe URL-to-Markdown, OpenGraph/JSON-LD metadata, RSS/Atom/JSON-Feed and XML sitemap extractor with hidden prompt-injection hygiene.",
+  "websiteUrl": "https://webbrief.digitalfuture.app",
+  "repository": {
+    "url": "https://github.com/digitalfuture/webbrief-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://webbrief.digitalfuture.app/mcp"
+    }
+  ]
+}

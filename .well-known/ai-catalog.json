@@ -380,6 +380,33 @@
         "registryName": "io.github.digitalfuture/signalfeed-mcp",
         "repository": "https://github.com/digitalfuture/signalfeed-mcp"
       }
+    },
+    {
+      "identifier": "urn:air:digitalfuture.app:mcp:webbrief",
+      "displayName": "WebBrief",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/webbrief.json",
+      "description": "SSRF-safe URL-to-Markdown, OpenGraph/JSON-LD metadata, RSS/Atom/JSON-Feed and XML sitemap extractor with hidden prompt-injection hygiene.",
+      "representativeQueries": [
+        "extract clean markdown from this URL",
+        "parse this RSS feed or sitemap",
+        "get OpenGraph and JSON-LD metadata for this page"
+      ],
+      "metadata": {
+        "mcpEndpoint": "https://webbrief.digitalfuture.app/mcp",
+        "transport": "streamable-http",
+        "openapi": "https://webbrief.digitalfuture.app/openapi.json",
+        "x402": "https://webbrief.digitalfuture.app/.well-known/x402",
+        "agentCard": "https://webbrief.digitalfuture.app/.well-known/agent.json",
+        "pricingUsd": "$0.002-$0.01",
+        "paymentRails": [
+          "x402:base-usdc",
+          "x402:solana-usdc",
+          "polar:card-key"
+        ],
+        "registryName": "io.github.digitalfuture/webbrief-mcp",
+        "repository": "https://github.com/digitalfuture/webbrief-mcp"
+      }
     }
   ]
 }
