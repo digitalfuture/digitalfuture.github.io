@@ -411,7 +411,7 @@
               </div>
               <span class="grade-badge" title="Verified Live Track Record · Ed25519 Blinded">+891.7% · SR 2.55</span>
             </div>
-            <p>Cryptographically blinded Ed25519 crypto trading signals &amp; live portfolio weights (<code>weightPct</code>, <code>leverage</code>, <code>cashPct</code>) backed by <strong>2,858 closed trades</strong> (<strong>+891.69%</strong>, Sharpe <strong>2.55</strong>, PF <strong>1.77</strong>, Max DD <strong>-12.49%</strong>).</p>
+            <p>Cryptographically blinded Ed25519 crypto trading signals &amp; live portfolio weights (<code>weightPct</code>, <code>leverage</code>, <code>cashPct</code>) backed by <strong>2,858 historical trades + live Ed25519 commit-then-reveal</strong> (Sharpe <strong>2.55</strong>, PF <strong>1.77</strong>, Max DD <strong>-12.49%</strong>).</p>
             <div class="routes">
               <code>/v1/signals/live</code>
               <code>/v1/portfolio/live</code>
@@ -422,6 +422,8 @@
               <button type="button" class="copy-btn" data-copy='{"mcpServers":{"signalfeed":{"url":"https://signals.digitalfuture.app/mcp"}}}'>Copy MCP JSON</button>
               <a href="https://signals.digitalfuture.app" target="_blank" rel="noopener">Live Track Record</a>
               <a href="https://github.com/digitalfuture/signalfeed-mcp" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://github.com/digitalfuture/signalfeed-mcp/blob/main/anchors/commitments.jsonl" target="_blank" rel="noopener">Hash-Chain Anchor</a>
+              <a href="https://github.com/digitalfuture/signalfeed-mcp/blob/main/docs/VERIFICATION.md" target="_blank" rel="noopener">Verification Write-Up</a>
             </div>
           </article>
         </div>
@@ -484,6 +486,23 @@
 }</textarea>
           <pre id="demo-output" class="demo-output" hidden aria-live="polite"></pre>
         </div>
+
+        <div class="demo-panel" style="margin-top: 24px;">
+          <div class="demo-head">
+            <div>
+              <h2>Verify Live SignalFeed Ed25519 Proof (Free · Zero Trust)</h2>
+              <p class="muted">Separates <strong>historical backfill</strong> from <strong>live_committed</strong> forward trades (Ed25519 commit-then-reveal, anchored every 6h to GitHub).</p>
+            </div>
+            <button type="button" class="btn btn-primary" id="run-sf-verify-btn">Verify Latest Ed25519 Proof</button>
+          </div>
+          <p id="sf-live-stats" class="muted" style="margin: 8px 0 12px; font-size: 0.9rem;">Loading live SignalFeed stats…</p>
+          <div class="card-actions" style="margin-bottom: 10px;">
+            <a href="https://github.com/digitalfuture/mcp-x402-quickstart/blob/main/examples/signalfeed_copy_agent.mjs" target="_blank" rel="noopener">Copy-Rebalancer Starter (Node/Py)</a>
+            <a href="https://github.com/digitalfuture/signalfeed-mcp/blob/main/anchors/commitments.jsonl" target="_blank" rel="noopener">Public Hash-Chain Anchor</a>
+            <a href="https://github.com/digitalfuture/signalfeed-mcp/blob/main/docs/VERIFICATION.md" target="_blank" rel="noopener">Verification Write-Up</a>
+          </div>
+          <pre id="sf-verify-output" class="demo-output" hidden aria-live="polite"></pre>
+        </div>
       </div>
     </section>
 
@@ -540,6 +559,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js" defer></script>
+  <script src="./app.js?v=2" defer></script>
 </body>
 </html>

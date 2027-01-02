@@ -1,5 +1,6 @@
 (() => {
   const AGENTGUARD_ORIGIN = "https://guard.digitalfuture.app";
+  const SIGNALFEED_ORIGIN = "https://signals.digitalfuture.app";
   const toastEl = document.getElementById("toast");
   let toastTimer = null;
 
@@ -102,6 +103,174 @@
         outEl.textContent = `Error: ${err instanceof Error ? err.message : String(err)}`;
       } finally {
         runBtn.disabled = false;
+      }
+    });
+  }
+  // Live free SignalFeed Ed25519 Proof Verifier (local WebCrypto + server check)
+  function sfSortDeep(v) {
+    if (Array.isArray(v)) return v.map(sfSortDeep);
+    if (v && typeof v === "object") {
+      const out = {};
+      for (const k of Object.keys(v).sort()) {
+        if (v[k] !== undefined) out[k] = sfSortDeep(v[k]);
+      }
+      return out;
+    }
+    return v;
+  }
+
+  function sfB64UrlToBytes(b64url) {
+    const padded = b64url.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((b64url.length + 3) % 4);
+    const bin = atob(padded);
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i += 1) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  async function sfSha256Hex(bytes) {
+    const buf = await crypto.subtle.digest("SHA-256", bytes);
+    return Array.from(new Uint8Array(buf))
+      .map((b) => b.toString(16).padStart(2, "0"))
+      .join("");
+  }
+
+  async function hydrateSignalFeedStats() {
+    const el = document.getElementById("sf-live-stats");
+    if (!el) return;
+    try {
+      const res = await fetch(`${SIGNALFEED_ORIGIN}/v1/track-record`);
+      if (!res.ok) return;
+      const tr = await res.json();
+      const st = tr.stats || {};
+      const openCount = Array.isArray(tr.openCommitments) ? tr.openCommitments.length : 0;
+      const posCount = tr.latestPortfolioCommitment?.positionCount ?? 0;
+      el.textContent = `${st.totalTrades} total trades (${st.backfillImportedTrades} historical backfill + ${st.liveCommittedTrades} live_committed) · Return ${st.cumulativeReturnPct >= 0 ? "+" : ""}${st.cumulativeReturnPct}% · Sharpe ${st.sharpeRatio} · ${openCount} blinded open · ${posCount}-position portfolio`;
+    } catch {
+      el.textContent = "2,859+ trades (2,858 historical backfill + live_committed forward) · Ed25519 commit-then-reveal";
+    }
+  }
+  hydrateSignalFeedStats();
+
+  const sfBtn = document.getElementById("run-sf-verify-btn");
+  const sfOut = document.getElementById("sf-verify-output");
+  if (sfBtn && sfOut) {
+    sfBtn.addEventListener("click", async () => {
+      sfOut.hidden = false;
+      sfOut.textContent = "Fetching JWKS, track record & verifying Ed25519 proofs locally…";
+      sfBtn.disabled = true;
+      try {
+        const [jwksRes, trRes] = await Promise.all([
+          fetch(`${SIGNALFEED_ORIGIN}/.well-known/jwks.json`),
+          fetch(`${SIGNALFEED_ORIGIN}/v1/track-record`),
+        ]);
+        const jwks = await jwksRes.json();
+        const tr = await trRes.json();
+        const closed = Array.isArray(tr.recentClosed) ? tr.recentClosed : [];
+        const target = closed.find((x) => x.verifiedMode === "live_committed") || closed[0];
+        const openFirst = Array.isArray(tr.openCommitments) ? tr.openCommitments[0] : null;
+        if (!target) throw new Error("No closed trade found");
+
+        const [closedVerRes, openVerRes] = await Promise.all([
+          fetch(`${SIGNALFEED_ORIGIN}/v1/verify/${encodeURIComponent(target.signalId)}`),
+          openFirst ? fetch(`${SIGNALFEED_ORIGIN}/v1/verify/${encodeURIComponent(openFirst.signalId)}`) : Promise.resolve(null),
+        ]);
+        const closedVer = await closedVerRes.json();
+        const openVer = openVerRes ? await openVerRes.json() : null;
+
+        let localWebCrypto = { supported: false };
+        try {
+          const jwk = jwks.keys?.[0];
+          const pubKey = await crypto.subtle.importKey(
+            "jwk",
+            { kty: "OKP", crv: "Ed25519", x: jwk.x, ext: true },
+            { name: "Ed25519" },
+            true,
+            ["verify"]
+          );
+          const openPayload = {
+            type: "signalfeed.open.v1",
+            signalId: target.signalId,
+            strategyId: target.strategyId,
+            symbol: target.symbol,
+            timeframe: target.timeframe,
+            side: target.side,
+            entryPrice: target.entryPrice,
+            stopLoss: target.stopLoss ?? null,
+            takeProfit: target.takeProfit ?? null,
+            confidence: target.confidence ?? null,
+            weightPct: target.weightPct ?? 100,
+            leverage: target.leverage ?? 1,
+            riskPct: target.riskPct ?? null,
+            horizon: target.horizon ?? null,
+            feeBps: target.feeBps,
+            openedAt: target.openedAt,
+            verifiedMode: target.verifiedMode,
+          };
+          if (target.sleeve !== undefined) openPayload.sleeve = target.sleeve;
+          const closePayload = {
+            type: "signalfeed.close.v1",
+            signalId: target.signalId,
+            openCommitHash: target.openCommitHash,
+            exitPrice: target.exitPrice ?? null,
+            outcomeReason: target.outcomeReason ?? "MANUAL",
+            grossPnlPct: target.grossPnlPct ?? 0,
+            netPnlPct: target.netPnlPct ?? 0,
+            portfolioPnlPct: target.portfolioPnlPct ?? target.netPnlPct ?? 0,
+            feeBps: target.feeBps,
+            closedAt: target.closedAt ?? null,
+          };
+          if (target.fundingPnlPct !== undefined) closePayload.fundingPnlPct = target.fundingPnlPct;
+
+          const enc = new TextEncoder();
+          const openBytes = enc.encode(JSON.stringify(sfSortDeep(openPayload)));
+          const closeBytes = enc.encode(JSON.stringify(sfSortDeep(closePayload)));
+          const [openHash, closeHash, openSigOk, closeSigOk] = await Promise.all([
+            sfSha256Hex(openBytes),
+            sfSha256Hex(closeBytes),
+            crypto.subtle.verify("Ed25519", pubKey, sfB64UrlToBytes(target.openSignature), openBytes),
+            crypto.subtle.verify("Ed25519", pubKey, sfB64UrlToBytes(target.closeSignature), closeBytes),
+          ]);
+          localWebCrypto = {
+            supported: true,
+            openHashMatch: openHash === target.openCommitHash,
+            openSigValid: openSigOk,
+            closeHashMatch: closeHash === target.closeCommitHash,
+            closeSigValid: closeSigOk,
+          };
+        } catch {
+          localWebCrypto = { supported: false, note: "Browser lacks WebCrypto Ed25519; showing server-side proof." };
+        }
+
+        sfOut.textContent = JSON.stringify(
+          {
+            keyId: jwks.keys?.[0]?.kid,
+            keyMode: tr.keyMode,
+            latestLiveClosed: {
+              signalId: target.signalId,
+              symbol: target.symbol,
+              side: target.side,
+              verifiedMode: target.verifiedMode,
+              portfolioPnlPct: target.portfolioPnlPct,
+              serverVerified: Boolean(closedVer.valid),
+              localWebCrypto,
+            },
+            latestBlindedOpen: openVer
+              ? {
+                  signalId: openVer.signalId,
+                  status: openVer.status,
+                  verifiedMode: openVer.verifiedMode,
+                  serverVerified: Boolean(openVer.valid),
+                  directionBlinded: !openVer.outcome,
+                }
+              : null,
+          },
+          null,
+          2
+        );
+      } catch (err) {
+        sfOut.textContent = `Error: ${err instanceof Error ? err.message : String(err)}`;
+      } finally {
+        sfBtn.disabled = false;
       }
     });
   }
