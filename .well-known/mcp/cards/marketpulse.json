@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/marketpulse-mcp",
+  "version": "0.1.0",
+  "title": "MarketPulse",
+  "description": "Real-time crypto derivatives and DeFi oracle: Hyperliquid funding carry, Polymarket movers, Fear & Greed, and DeFiLlama yields/stablecoins.",
+  "websiteUrl": "https://marketpulse-mcp.cloud.run",
+  "repository": {
+    "url": "https://github.com/digitalfuture/marketpulse-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://marketpulse-mcp.cloud.run/mcp"
+    }
+  ]
+}

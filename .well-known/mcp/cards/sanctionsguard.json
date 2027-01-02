@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/sanctionsguard-x402",
+  "version": "0.2.0",
+  "title": "SanctionsGuard",
+  "description": "OFAC, UN, EU and UK sanctions screening, ScamSniffer phishing intel and Level 1.5 pre-flight crypto wallet AML risk.",
+  "websiteUrl": "https://sanctionsguard.cloud.run",
+  "repository": {
+    "url": "https://github.com/digitalfuture/sanctionsguard-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sanctionsguard.cloud.run/mcp"
+    }
+  ]
+}

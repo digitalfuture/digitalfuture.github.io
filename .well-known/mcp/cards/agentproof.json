@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/agentproof-x402",
+  "version": "0.2.2",
+  "title": "AgentProof",
+  "description": "Ed25519 signed web attestations, A2A JSON notary and signed URL diff oracle.",
+  "websiteUrl": "https://proof.digitalfuture.app",
+  "repository": {
+    "url": "https://github.com/digitalfuture/agentproof-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://proof.digitalfuture.app/mcp"
+    }
+  ]
+}

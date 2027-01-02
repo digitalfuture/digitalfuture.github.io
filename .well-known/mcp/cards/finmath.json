@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/finmath-x402",
+  "version": "0.1.1",
+  "title": "FinMath",
+  "description": "Deterministic VAT/GST/sales-tax math, IBAN/SWIFT/LEI validation and global business-day calendars.",
+  "websiteUrl": "https://finmath.digitalfuture.app",
+  "repository": {
+    "url": "https://github.com/digitalfuture/finmath-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://finmath.digitalfuture.app/mcp"
+    }
+  ]
+}

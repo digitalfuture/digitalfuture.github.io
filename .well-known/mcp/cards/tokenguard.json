@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/tokenguard-mcp",
+  "version": "0.1.0",
+  "title": "TokenGuard",
+  "description": "Pre-trade Solana SPL and EVM token honeypot, mint/freeze authority, liquidity and rug-pull risk oracle (grade A+..F).",
+  "websiteUrl": "https://tokenguard.cloud.run",
+  "repository": {
+    "url": "https://github.com/digitalfuture/tokenguard-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tokenguard.cloud.run/mcp"
+    }
+  ]
+}

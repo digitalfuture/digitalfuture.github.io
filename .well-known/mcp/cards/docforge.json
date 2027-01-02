@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/docforge-x402",
+  "version": "0.1.0",
+  "title": "DocForge",
+  "description": "Binary PDF reports, exact-math invoices, Excel .xlsx with SUM formulas and Word .docx generator.",
+  "websiteUrl": "https://docforge.cloud.run",
+  "repository": {
+    "url": "https://github.com/digitalfuture/docforge-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://docforge.cloud.run/mcp"
+    }
+  ]
+}

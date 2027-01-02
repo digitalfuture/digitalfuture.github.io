@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/filingfeed-x402",
+  "version": "0.2.1",
+  "title": "FilingFeed",
+  "description": "SEC EDGAR filings, US-GAAP XBRL financials and US Federal Register as clean JSON.",
+  "websiteUrl": "https://filings.digitalfuture.app",
+  "repository": {
+    "url": "https://github.com/digitalfuture/filingfeed-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://filings.digitalfuture.app/mcp"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/scrubfix-x402",
+  "version": "0.1.1",
+  "title": "ScrubFix",
+  "description": "Deterministic PII and secret redactor, broken JSON repair and RFC-4180 CSV normalizer.",
+  "websiteUrl": "https://scrubfix.digitalfuture.app",
+  "repository": {
+    "url": "https://github.com/digitalfuture/scrubfix-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://scrubfix.digitalfuture.app/mcp"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/agentlint-x402",
+  "version": "0.1.1",
+  "title": "AgentLint",
+  "description": "Validator for x402 v1/v2 responses, MCP server.json and A2A/OpenAPI 3.1 specs.",
+  "websiteUrl": "https://lint.digitalfuture.app",
+  "repository": {
+    "url": "https://github.com/digitalfuture/agentlint-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lint.digitalfuture.app/mcp"
+    }
+  ]
+}

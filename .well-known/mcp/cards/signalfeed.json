@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/signalfeed-mcp",
+  "version": "0.2.0",
+  "title": "SignalFeed",
+  "description": "Cryptographically blinded Ed25519 crypto trading signals and live portfolio weights (weightPct, leverage, cashPct) backed by 2,858 closed trades (+891.69%, Sharpe 2.55).",
+  "websiteUrl": "https://signals.digitalfuture.app",
+  "repository": {
+    "url": "https://github.com/digitalfuture/signalfeed-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://signals.digitalfuture.app/mcp"
+    }
+  ]
+}

@@ -1,6 +1,11 @@
 {
   "@context": "https://agenticresourcediscovery.org/context/v1",
   "specVersion": "1.0",
+  "host": {
+    "identifier": "https://digitalfuture.app",
+    "displayName": "DigitalFuture",
+    "documentationUrl": "https://digitalfuture.app/llms.txt"
+  },
   "publisher": {
     "identifier": "digitalfuture.app",
     "displayName": "DigitalFuture",
@@ -11,8 +16,8 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:agentguard",
       "displayName": "AgentGuard + AgentPulse",
-      "type": "application/vnd.mcp+json",
-      "url": "https://guard.digitalfuture.app/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/agentguard.json",
       "description": "MCP tool-poisoning scanner, x402 endpoint auditor, prompt-injection sanitizer, stale-state and cross-agent handoff QA, and a live radar of safe x402 endpoints.",
       "representativeQueries": [
         "is this MCP server safe to connect to?",
@@ -20,6 +25,7 @@
         "validate this agent handoff for stale state"
       ],
       "metadata": {
+        "mcpEndpoint": "https://guard.digitalfuture.app/mcp",
         "transport": "streamable-http",
         "openapi": "https://guard.digitalfuture.app/openapi.json",
         "x402": "https://guard.digitalfuture.app/.well-known/x402",
@@ -37,14 +43,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:agentproof",
       "displayName": "AgentProof",
-      "type": "application/vnd.mcp+json",
-      "url": "https://proof.digitalfuture.app/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/agentproof.json",
       "description": "Ed25519 signed web attestations, A2A JSON notary and signed URL diff oracle.",
       "representativeQueries": [
         "sign a tamper-proof attestation of this web page",
         "notarize this JSON agreement between agents"
       ],
       "metadata": {
+        "mcpEndpoint": "https://proof.digitalfuture.app/mcp",
         "transport": "streamable-http",
         "openapi": "https://proof.digitalfuture.app/openapi.json",
         "x402": "https://proof.digitalfuture.app/.well-known/x402",
@@ -62,14 +69,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:chaindecode",
       "displayName": "ChainDecode",
-      "type": "application/vnd.mcp+json",
-      "url": "https://decode.digitalfuture.app/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/chaindecode.json",
       "description": "EVM/Base calldata and ABI decoder with pre-flight transaction approval risk audit.",
       "representativeQueries": [
         "decode this transaction calldata",
         "is this token approval risky?"
       ],
       "metadata": {
+        "mcpEndpoint": "https://decode.digitalfuture.app/mcp",
         "transport": "streamable-http",
         "openapi": "https://decode.digitalfuture.app/openapi.json",
         "x402": "https://decode.digitalfuture.app/.well-known/x402",
@@ -87,14 +95,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:filingfeed",
       "displayName": "FilingFeed",
-      "type": "application/vnd.mcp+json",
-      "url": "https://filings.digitalfuture.app/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/filingfeed.json",
       "description": "SEC EDGAR filings, US-GAAP XBRL financials and US Federal Register as clean JSON.",
       "representativeQueries": [
         "latest 10-K filings for NVDA",
         "Apple R&D expense from XBRL"
       ],
       "metadata": {
+        "mcpEndpoint": "https://filings.digitalfuture.app/mcp",
         "transport": "streamable-http",
         "openapi": "https://filings.digitalfuture.app/openapi.json",
         "x402": "https://filings.digitalfuture.app/.well-known/x402",
@@ -112,14 +121,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:pkgshield",
       "displayName": "PkgShield",
-      "type": "application/vnd.mcp+json",
-      "url": "https://pkgshield.digitalfuture.app/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/pkgshield.json",
       "description": "npm and PyPI supply-chain CVE, OSV malware, typosquatting and license auditor.",
       "representativeQueries": [
         "is this npm package safe to install?",
         "check pypi package for malware"
       ],
       "metadata": {
+        "mcpEndpoint": "https://pkgshield.digitalfuture.app/mcp",
         "transport": "streamable-http",
         "openapi": "https://pkgshield.digitalfuture.app/openapi.json",
         "x402": "https://pkgshield.digitalfuture.app/.well-known/x402",
@@ -137,14 +147,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:scrubfix",
       "displayName": "ScrubFix",
-      "type": "application/vnd.mcp+json",
-      "url": "https://scrubfix.digitalfuture.app/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/scrubfix.json",
       "description": "Deterministic PII and secret redactor, broken JSON repair and RFC-4180 CSV normalizer.",
       "representativeQueries": [
         "redact PII and API keys from this text",
         "repair this broken JSON"
       ],
       "metadata": {
+        "mcpEndpoint": "https://scrubfix.digitalfuture.app/mcp",
         "transport": "streamable-http",
         "openapi": "https://scrubfix.digitalfuture.app/openapi.json",
         "x402": "https://scrubfix.digitalfuture.app/.well-known/x402",
@@ -162,14 +173,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:finmath",
       "displayName": "FinMath",
-      "type": "application/vnd.mcp+json",
-      "url": "https://finmath.digitalfuture.app/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/finmath.json",
       "description": "Deterministic VAT/GST/sales-tax math, IBAN/SWIFT/LEI validation and global business-day calendars.",
       "representativeQueries": [
         "calculate VAT for this invoice",
         "validate this IBAN"
       ],
       "metadata": {
+        "mcpEndpoint": "https://finmath.digitalfuture.app/mcp",
         "transport": "streamable-http",
         "openapi": "https://finmath.digitalfuture.app/openapi.json",
         "x402": "https://finmath.digitalfuture.app/.well-known/x402",
@@ -187,14 +199,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:agentlint",
       "displayName": "AgentLint",
-      "type": "application/vnd.mcp+json",
-      "url": "https://lint.digitalfuture.app/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/agentlint.json",
       "description": "Validator for x402 v1/v2 responses, MCP server.json and A2A/OpenAPI 3.1 specs.",
       "representativeQueries": [
         "lint my x402 402 response",
         "validate my MCP server.json"
       ],
       "metadata": {
+        "mcpEndpoint": "https://lint.digitalfuture.app/mcp",
         "transport": "streamable-http",
         "openapi": "https://lint.digitalfuture.app/openapi.json",
         "x402": "https://lint.digitalfuture.app/.well-known/x402",
@@ -212,14 +225,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:docparse",
       "displayName": "DocParse",
-      "type": "application/vnd.mcp+json",
-      "url": "https://docparse.cloud.run/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/docparse.json",
       "description": "PDF, DOCX, XLSX and HTML to clean Markdown and JSON/CSV tables.",
       "representativeQueries": [
         "convert this PDF to markdown",
         "extract tables from this xlsx"
       ],
       "metadata": {
+        "mcpEndpoint": "https://docparse.cloud.run/mcp",
         "transport": "streamable-http",
         "openapi": "https://docparse.cloud.run/openapi.json",
         "x402": "https://docparse.cloud.run/.well-known/x402",
@@ -237,14 +251,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:docforge",
       "displayName": "DocForge",
-      "type": "application/vnd.mcp+json",
-      "url": "https://docforge.cloud.run/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/docforge.json",
       "description": "Binary PDF reports, exact-math invoices, Excel .xlsx with SUM formulas and Word .docx generator.",
       "representativeQueries": [
         "generate a PDF invoice",
         "create an xlsx report with totals"
       ],
       "metadata": {
+        "mcpEndpoint": "https://docforge.cloud.run/mcp",
         "transport": "streamable-http",
         "openapi": "https://docforge.cloud.run/openapi.json",
         "x402": "https://docforge.cloud.run/.well-known/x402",
@@ -262,8 +277,8 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:sanctionsguard",
       "displayName": "SanctionsGuard",
-      "type": "application/vnd.mcp+json",
-      "url": "https://sanctionsguard.cloud.run/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/sanctionsguard.json",
       "description": "OFAC, UN, EU and UK sanctions screening, ScamSniffer phishing intel and Level 1.5 pre-flight crypto wallet AML risk.",
       "representativeQueries": [
         "is this wallet sanctioned?",
@@ -271,6 +286,7 @@
         "pre-flight risk check for this crypto address"
       ],
       "metadata": {
+        "mcpEndpoint": "https://sanctionsguard.cloud.run/mcp",
         "transport": "streamable-http",
         "openapi": "https://sanctionsguard.cloud.run/openapi.json",
         "x402": "https://sanctionsguard.cloud.run/.well-known/x402",
@@ -288,14 +304,15 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:tokenguard",
       "displayName": "TokenGuard",
-      "type": "application/vnd.mcp+json",
-      "url": "https://tokenguard.cloud.run/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/tokenguard.json",
       "description": "Pre-trade Solana SPL and EVM token honeypot, mint/freeze authority, liquidity and rug-pull risk oracle (grade A+..F).",
       "representativeQueries": [
         "is this Solana token safe to buy?",
         "audit this Base token for honeypot risk"
       ],
       "metadata": {
+        "mcpEndpoint": "https://tokenguard.cloud.run/mcp",
         "transport": "streamable-http",
         "openapi": "https://tokenguard.cloud.run/openapi.json",
         "x402": "https://tokenguard.cloud.run/.well-known/x402",
@@ -313,8 +330,8 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:marketpulse",
       "displayName": "MarketPulse",
-      "type": "application/vnd.mcp+json",
-      "url": "https://marketpulse-mcp.cloud.run/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/marketpulse.json",
       "description": "Real-time crypto derivatives and DeFi oracle: Hyperliquid funding carry, Polymarket movers, Fear & Greed, and DeFiLlama yields/stablecoins.",
       "representativeQueries": [
         "current Hyperliquid funding rates",
@@ -322,6 +339,7 @@
         "best stablecoin DeFi yields"
       ],
       "metadata": {
+        "mcpEndpoint": "https://marketpulse-mcp.cloud.run/mcp",
         "transport": "streamable-http",
         "openapi": "https://marketpulse-mcp.cloud.run/openapi.json",
         "x402": "https://marketpulse-mcp.cloud.run/.well-known/x402",
@@ -339,8 +357,8 @@
     {
       "identifier": "urn:air:digitalfuture.app:mcp:signalfeed",
       "displayName": "SignalFeed",
-      "type": "application/vnd.mcp+json",
-      "url": "https://signals.digitalfuture.app/mcp",
+      "type": "application/mcp-server-card+json",
+      "url": "https://digitalfuture.app/.well-known/mcp/cards/signalfeed.json",
       "description": "Cryptographically blinded Ed25519 crypto trading signals and live portfolio weights (weightPct, leverage, cashPct) backed by 2,858 closed trades (+891.69%, Sharpe 2.55).",
       "representativeQueries": [
         "get live blinded crypto trading signals",
@@ -348,6 +366,7 @@
         "get current crypto portfolio allocation"
       ],
       "metadata": {
+        "mcpEndpoint": "https://signals.digitalfuture.app/mcp",
         "transport": "streamable-http",
         "openapi": "https://signals.digitalfuture.app/openapi.json",
         "x402": "https://signals.digitalfuture.app/.well-known/x402",

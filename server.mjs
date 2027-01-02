@@ -36,16 +36,16 @@ const server = http.createServer((req, res) => {
   }
 
   const name = reqPath === "/" ? "index.html" : reqPath.replace(/^\/+/, "");
-  if (name === ".well-known/ai-catalog.json") {
-    const catalogPath = path.join(__dirname, ".well-known", "ai-catalog.json");
-    if (fs.existsSync(catalogPath)) {
+  if (name === ".well-known/ai-catalog.json" || /^\.well-known\/mcp\/cards\/[a-z0-9-]+\.json$/.test(name)) {
+    const jsonPath = path.join(__dirname, ...name.split("/"));
+    if (fs.existsSync(jsonPath)) {
       res.writeHead(200, {
         "Content-Type": "application/json; charset=utf-8",
-        "Cache-Control": "public, max-age=3600",
+        "Cache-Control": "public, max-age=300",
         "Access-Control-Allow-Origin": "*",
         "X-Content-Type-Options": "nosniff",
       });
-      fs.createReadStream(catalogPath).pipe(res);
+      fs.createReadStream(jsonPath).pipe(res);
       return;
     }
   }

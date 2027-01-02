@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "io.github.digitalfuture/docparse-x402",
+  "version": "0.1.0",
+  "title": "DocParse",
+  "description": "PDF, DOCX, XLSX and HTML to clean Markdown and JSON/CSV tables.",
+  "websiteUrl": "https://docparse.cloud.run",
+  "repository": {
+    "url": "https://github.com/digitalfuture/docparse-x402",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://docparse.cloud.run/mcp"
+    }
+  ]
+}

@@ -58,10 +58,22 @@ function buildWorkerSource() {
     "/.well-known/ai-catalog.json": {
       content: fs.readFileSync(path.join(rootDir, ".well-known", "ai-catalog.json"), "utf8"),
       type: "application/json; charset=utf-8",
-      cache: "public, max-age=3600",
+      cache: "public, max-age=300",
       cors: true,
     },
   };
+
+  const cardsDir = path.join(rootDir, ".well-known", "mcp", "cards");
+  if (fs.existsSync(cardsDir)) {
+    for (const file of fs.readdirSync(cardsDir).filter((f) => f.endsWith(".json")).sort()) {
+      textFiles[`/.well-known/mcp/cards/${file}`] = {
+        content: fs.readFileSync(path.join(cardsDir, file), "utf8"),
+        type: "application/json; charset=utf-8",
+        cache: "public, max-age=300",
+        cors: true,
+      };
+    }
+  }
 
   const binaryFiles = {
     "/icon.png": { b64: fs.readFileSync(path.join(rootDir, "icon.png")).toString("base64"), type: "image/png", cache: "public, max-age=86400" },
